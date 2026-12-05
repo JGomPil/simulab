@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: SimuLab — simuladores web para la docencia
+message: >-
+  Si utiliza estos simuladores en docencia o en investigación, cítelos
+  con los datos siguientes.
+type: software
+authors:
+  - family-names: Gómez Pilar
+    given-names: Javier
+    orcid: https://orcid.org/0000-0001-7882-7890
+    affiliation: >-
+      Grupo de Ingeniería Biomédica, Universidad de Valladolid
+repository-code: https://github.com/JGomPil/simulab
+url: https://jgompil.github.io/simulab/
+abstract: >-
+  Colección de simuladores web de uso libre para la docencia en
+  ingeniería biomédica y en ingeniería de telecomunicación. RadioNav
+  simula sistemas de radiodeterminación y radionavegación; NeuroLab,
+  el procesado de señales neurofisiológicas; DataLab, el análisis de
+  datos biomédicos. Funcionan en el navegador, sin instalación ni
+  registro, y están pensados para que el estudiante manipule los
+  parámetros y vea el efecto en tiempo real.
+keywords:
+  - docencia
+  - simulación
+  - ingeniería biomédica
+  - procesado de señal
+  - recursos educativos abiertos
+license: MIT
